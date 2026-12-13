@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aline Fox 😈 | Conteúdo Exclusivo</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Biblioteca QRCode.js para gerar QR Code dinâmico -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#060608',
+                        cardBg: '#0f0f13',
+                        accentPink: '#e11d48',
+                        accentPurple: '#9333ea'
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'fade-up': 'fadeUp 0.6s ease-out forwards',
+                        'shimmer': 'shimmer 2.5s infinite linear',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: 0.4, transform: 'scale(1)' },
+                            '50%': { opacity: 0.7, transform: 'scale(1.05)' },
+                        },
+                        fadeUp: {
+                            '0%': { opacity: 0, transform: 'translateY(20px)' },
+                            '100%': { opacity: 1, transform: 'translateY(0)' },
+                        },
+                        shimmer: {
+                            '0%': { transform: 'translateX(-100%)' },
+                            '100%': { transform: 'translateX(100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-darkBg text-zinc-100 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-rose-600 selection:text-white relative overflow-x-hidden">
+
+    <!-- Efeitos de Luz Neon no Fundo (Ambiente Dark) -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div class="absolute -top-32 -left-32 w-96 h-96 bg-rose-600/15 rounded-full blur-[120px] animate-pulse-glow"></div>
+        <div class="absolute top-1/3 -right-32 w-96 h-96 bg-purple-600/15 rounded-full blur-[130px] animate-pulse-glow" style="animation-delay: 1.5s;"></div>
+        <div class="absolute -bottom-32 left-1/3 w-96 h-96 bg-pink-600/10 rounded-full blur-[120px] animate-pulse-glow" style="animation-delay: 3s;"></div>
+    </div>
+
+    <!-- Cabeçalho / Perfil -->
+    <header class="w-full border-b border-zinc-800/60 bg-darkBg/75 backdrop-blur-xl sticky top-0 z-40 transition-all">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-3.5 group">
+                <div class="relative">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-rose-600 to-purple-600 rounded-full blur opacity-60 group-hover:opacity-100 transition duration-500"></div>
+                    <img src="https://placehold.co/100x100/18181b/e11d48?text=AF" 
+                         onerror="this.src='https://placehold.co/100x100/18181b/ffffff?text=Aline'"
+                         alt="Aline Fox" 
+                         class="relative w-12 h-12 rounded-full object-cover border-2 border-zinc-900">
+                    <span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-emerald-500 border-2 border-darkBg rounded-full animate-pulse" title="Online agora"></span>
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-black tracking-tight bg-gradient-to-r from-rose-500 via-pink-500 to-purple-500 bg-clip-text text-transparent flex items-center gap-1.5">
+                        Aline Fox 😈
+                    </h1>
+                    <p class="text-xs text-zinc-400 flex items-center gap-1.5 mt-0.5">
+                        <i data-lucide="badge-check" class="w-3.5 h-3.5 text-rose-500"></i>
+                        <span>Perfil Oficial • Acesso Imediato</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 bg-zinc-900/90 border border-emerald-500/20 px-3.5 py-1.5 rounded-full text-xs font-semibold text-emerald-400 shadow-lg shadow-emerald-950/20">
+                <i data-lucide="qr-code" class="w-3.5 h-3.5 text-emerald-400"></i>
+                <span>PIX Exclusivo</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-7xl w-full mx-auto px-3 sm:px-6 py-8 sm:py-12 flex-grow relative z-10">
+        
+        <!-- Banner de Boas-vindas -->
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10 animate-fade-up">
+            <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 mb-3 text-xs font-bold tracking-wider text-rose-400 uppercase bg-rose-500/10 border border-rose-500/25 rounded-full shadow-sm">
+                <i data-lucide="flame" class="w-3.5 h-3.5 text-rose-500"></i>
+                <span>Conteúdo VIP Desbloqueável</span>
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-black text-white mb-3 tracking-tight leading-tight">
+                Escolha o seu <span class="bg-gradient-to-r from-rose-500 to-purple-500 bg-clip-text text-transparent">pacote exclusivo</span>
+            </h2>
+            <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+                Selecione abaixo o conteúdo que deseja desbloquear agora mesmo. Pagamento rápido, discreto e 100% seguro via <strong class="text-emerald-400 font-semibold">PIX</strong>.
+            </p>
+        </div>
+
+        <!-- Grid de Pacotes / Embeds de Venda (Compactos e Lado a Lado) -->
+        <div id="products-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+            <!-- Os cards serão renderizados via JavaScript com animações escalonadas -->
+        </div>
+
+    </main>
+
+    <!-- Modal de Pagamento PIX -->
+    <div id="pix-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md opacity-0 transition-opacity duration-300">
+        <div id="pix-modal-content" class="bg-zinc-900/95 border border-zinc-800 rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl shadow-rose-950/30 relative transform scale-95 transition-all duration-300">
+            
+            <!-- Botão Fechar -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 w-9 h-9 flex items-center justify-center rounded-full bg-zinc-800/80 text-zinc-400 hover:text-white hover:bg-rose-600/20 hover:border-rose-500/30 border border-transparent transition cursor-pointer">
+                <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+
+            <!-- Cabeçalho do Modal -->
+            <div class="text-center mb-6">
+                <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mx-auto mb-3.5 shadow-lg shadow-emerald-500/10 animate-float">
+                    <i data-lucide="qr-code" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-black text-white tracking-tight" id="modal-title">Desbloquear Conteúdo</h3>
+                <p class="text-xs text-zinc-400 mt-1 flex items-center justify-center gap-1">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    <span>Pagamento instantâneo via PIX</span>
+                </p>
+            </div>
+
+            <!-- Resumo do Pedido -->
+            <div class="bg-darkBg/90 border border-zinc-800/90 rounded-2xl p-4 mb-5 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold block mb-0.5">Pacote selecionado</span>
+                    <span class="font-bold text-zinc-100 text-base" id="modal-item-name">pé 🔥🔥😈</span>
+                </div>
+                <div class="text-right">
+                    <span class="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold block mb-0.5">Valor total</span>
+                    <span class="font-black text-xl text-emerald-400" id="modal-item-price">20$</span>
+                </div>
+            </div>
+
+            <!-- Etapa 1: Formulário de Contato (E-mail e Telefone) -->
+            <form id="customer-info-form" onsubmit="submitCustomerInfo(event)" class="space-y-4">
+                <div class="bg-rose-500/10 border border-rose-500/20 rounded-xl p-3 text-xs text-rose-200 flex items-start gap-2">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-rose-400 shrink-0 mt-0.5"></i>
+                    <span>Informe seu <strong>e-mail</strong> e <strong>WhatsApp</strong> abaixo para receber o acesso ao conteúdo assim que o PIX for confirmado.</span>
+                </div>
+
+                <div>
+                    <label for="customer-email" class="block text-[11px] uppercase tracking-wider text-zinc-400 font-semibold mb-1.5 px-1">Seu melhor E-mail</label>
+                    <div class="relative flex items-center">
+                        <i data-lucide="mail" class="w-4 h-4 text-zinc-500 absolute left-3.5 pointer-events-none"></i>
+                        <input type="email" id="customer-email" required placeholder="exemplo@email.com"
+                               class="w-full bg-darkBg/90 border border-zinc-800 focus:border-rose-500 rounded-xl py-3 pl-10 pr-3.5 text-sm text-zinc-100 placeholder-zinc-600 outline-none transition">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="customer-phone" class="block text-[11px] uppercase tracking-wider text-zinc-400 font-semibold mb-1.5 px-1">Telefone / WhatsApp</label>
+                    <div class="relative flex items-center">
+                        <i data-lucide="phone" class="w-4 h-4 text-zinc-500 absolute left-3.5 pointer-events-none"></i>
+                        <input type="tel" id="customer-phone" required placeholder="(11) 99999-9999" maxlength="15" oninput="formatPhone(this)"
+                               class="w-full bg-darkBg/90 border border-zinc-800 focus:border-rose-500 rounded-xl py-3 pl-10 pr-3.5 text-sm text-zinc-100 placeholder-zinc-600 outline-none transition">
+                    </div>
+                </div>
+
+                <div id="form-error-msg" class="hidden text-xs text-rose-400 bg-rose-500/10 border border-rose-500/25 rounded-xl p-2.5 text-center">
+                    Por favor, preencha um e-mail válido e um telefone completo com DDD.
+                </div>
+
+                <button type="submit"
+                        class="relative overflow-hidden w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-rose-600 via-pink-600 to-purple-600 hover:from-rose-500 hover:via-pink-500 hover:to-purple-500 text-white font-black text-sm flex items-center justify-center gap-2 transition shadow-lg shadow-rose-600/25 cursor-pointer group">
+                    <span>Gerar QR Code PIX</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </form>
+
+            <!-- Etapa 2: Área do Link de Pagamento / Chave PIX -->
+            <div id="pix-payment-step" class="hidden space-y-4">
+                <!-- Resumo dos dados informados pelo cliente -->
+                <div class="flex items-center justify-between bg-zinc-950/70 border border-zinc-800/80 rounded-xl px-3 py-2 text-[11px] text-zinc-400">
+                    <div class="truncate pr-2">
+                        <span class="block text-zinc-300 font-medium truncate" id="confirmed-email"></span>
+                        <span class="block text-zinc-500" id="confirmed-phone"></span>
+                    </div>
+                    <button type="button" onclick="editCustomerInfo()" class="text-rose-400 hover:text-rose-300 font-semibold underline shrink-0 cursor-pointer">
+                        Alterar
+                    </button>
+                </div>
+
+                <div id="payment-link-container" class="hidden space-y-4">
+                    <!-- QR Code Gerado Automaticamente -->
+                    <div class="bg-darkBg/90 border border-zinc-800 rounded-2xl p-4 flex flex-col items-center justify-center text-center">
+                        <span class="text-[11px] uppercase tracking-wider text-zinc-400 font-semibold mb-3 flex items-center gap-1.5">
+                            <i data-lucide="scan-line" class="w-3.5 h-3.5 text-emerald-400"></i>
+                            <span>Escaneie o QR Code para pagar</span>
+                        </span>
+                        <div class="p-3 bg-white rounded-2xl shadow-lg shadow-emerald-500/10">
+                            <div id="qrcode-canvas" class="flex items-center justify-center"></div>
+                        </div>
+                    </div>
+
+                    <!-- Botão para Abrir Link Direto -->
+                    <a id="external-pix-link" href="#" target="_blank" rel="noopener noreferrer"
+                       class="hidden relative overflow-hidden w-full py-4 px-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-zinc-950 font-black text-sm flex items-center justify-center gap-2 transition shadow-lg shadow-emerald-500/25 group">
+                        <span>Abrir Link de Pagamento PIX</span>
+                        <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+                    </a>
+
+                    <!-- PIX Copia e Cola Pré-programado -->
+                    <div class="space-y-1.5">
+                        <span class="text-[11px] uppercase tracking-wider text-zinc-400 font-semibold block px-1">PIX Copia e Cola (Valor já definido)</span>
+                        <div class="flex items-center gap-2 bg-darkBg/90 border border-zinc-800 rounded-xl p-2">
+                            <input type="text" id="pix-link-copy-input" readonly value="" 
+                                   class="bg-transparent text-xs text-zinc-300 w-full outline-none font-mono px-1.5">
+                            <button onclick="copyDirectLink()" class="px-3.5 py-2 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 text-xs font-black rounded-lg transition shrink-0 flex items-center gap-1.5 cursor-pointer shadow-md shadow-emerald-500/20">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span>Copiar PIX</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Chave Aleatória Direta -->
+                    <div class="flex items-center justify-between bg-zinc-950/60 border border-zinc-800/80 rounded-xl px-3 py-2 text-[11px] text-zinc-400">
+                        <span class="truncate mr-2 font-mono">Chave: <strong class="text-zinc-200">c8feec4b-a246-45a1-9003-82f515272a41</strong></span>
+                        <span class="text-emerald-400 font-semibold shrink-0">EVP Oficial</span>
+                    </div>
+                </div>
+
+                <!-- Aviso / Placeholder caso o link ainda não tenha sido configurado -->
+                <div id="payment-pending-container" class="bg-darkBg/80 border border-dashed border-zinc-700/80 rounded-2xl p-4 text-center">
+                    <p class="text-xs text-zinc-400 mb-3 leading-relaxed">
+                        Link de pagamento PIX aguardando configuração ou copie o código de referência abaixo:
+                    </p>
+                    <div class="flex items-center gap-2 bg-zinc-900 border border-zinc-800 rounded-xl p-2">
+                        <input type="text" id="pix-copy-input" readonly value="LINK_OU_CHAVE_PIX_AQUI" 
+                               class="bg-transparent text-xs text-zinc-300 w-full outline-none font-mono px-1.5">
+                        <button onclick="copyPixCode()" class="px-3.5 py-2 bg-rose-600 hover:bg-rose-500 text-white text-xs font-bold rounded-lg transition shrink-0 flex items-center gap-1.5 cursor-pointer">
+                            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                            <span>Copiar</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notificação de Cópia -->
+            <div id="copy-feedback" class="hidden mt-3 text-center text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 py-2.5 rounded-xl flex items-center justify-center gap-1.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                <span>Código/Link PIX copiado com sucesso!</span>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-zinc-800/70 flex items-center justify-center gap-5 text-xs text-zinc-500">
+                <span class="flex items-center gap-1.5"><i data-lucide="eye-off" class="w-3.5 h-3.5 text-zinc-400"></i> Sigilo Absoluto</span>
+                <span class="flex items-center gap-1.5"><i data-lucide="zap" class="w-3.5 h-3.5 text-emerald-400"></i> Liberação Rápida</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="border-t border-zinc-900/90 bg-darkBg/90 backdrop-blur-md py-7 text-center text-xs text-zinc-500 relative z-10">
+        <div class="max-w-5xl mx-auto px-4">
+            <p class="font-bold text-zinc-300 mb-1 flex items-center justify-center gap-1.5">
+                <span>Aline Fox 😈 © 2026</span>
+                <span class="text-zinc-600">•</span>
+                <span class="text-zinc-400 font-normal">Todos os direitos reservados</span>
+            </p>
+            <p class="text-zinc-600">Conteúdo destinado exclusivamente a maiores de 18 anos. Pagamentos processados apenas via PIX.</p>
+        </div>
+    </footer>
+
+    <!-- Lógica JavaScript -->
+    <script>
+        /**
+         * CHAVE PIX OFICIAL E GERADOR DE BR CODE (PIX COPIA E COLA COM VALOR PRÉ-PROGRAMADO)
+         */
+        const PIX_KEY = "c8feec4b-a246-45a1-9003-82f515272a41";
+
+        function crc16CCITT(payload) {
+            let crc = 0xFFFF;
+            for (let i = 0; i < payload.length; i++) {
+                crc ^= (payload.charCodeAt(i) << 8);
+                for (let j = 0; j < 8; j++) {
+                    if ((crc & 0x8000) !== 0) {
+                        crc = ((crc << 1) ^ 0x1021) & 0xFFFF;
+                    } else {
+                        crc = (crc << 1) & 0xFFFF;
+                    }
+                }
+            }
+            return crc.toString(16).toUpperCase().padStart(4, '0');
+        }
+
+        function formatEMVField(id, value) {
+            const len = value.length.toString().padStart(2, '0');
+            return `${id}${len}${value}`;
+        }
+
+        function generatePixPayload(pixKey, amount, txid = "ALINEFOX") {
+            const amountStr = Number(amount).toFixed(2);
+            const gui = formatEMVField("00", "br.gov.bcb.pix");
+            const keyField = formatEMVField("01", pixKey);
+            const merchantAccountInfo = formatEMVField("26", gui + keyField);
+
+            const payloadFormat = formatEMVField("00", "01");
+            const merchantCategory = formatEMVField("52", "0000");
+            const transactionCurrency = formatEMVField("53", "986"); // BRL
+            const transactionAmount = formatEMVField("54", amountStr);
+            const countryCode = formatEMVField("58", "BR");
+            const merchantName = formatEMVField("59", "ALINE FOX");
+            const merchantCity = formatEMVField("60", "BRASIL");
+            const additionalData = formatEMVField("62", formatEMVField("05", txid));
+
+            const rawPayload = payloadFormat + merchantAccountInfo + merchantCategory + transactionCurrency + transactionAmount + countryCode + merchantName + merchantCity + additionalData + "6304";
+            const crc = crc16CCITT(rawPayload);
+            return rawPayload + crc;
+        }
+
+        /**
+         * CONFIGURAÇÃO DOS PRODUTOS COM VALOR PRÉ-PROGRAMADO NO PIX
+         */
+        const products = [
+            {
+                id: 1,
+                title: "pé 🔥🔥😈",
+                price: "20$",
+                amount: 20.00,
+                numericPrice: "R$ 20,00",
+                description: "Pack exclusivo de fotos e detalhes especiais dos pés sem censura.",
+                badge: "Mais Vendido",
+                icon: "sparkles",
+                image: "https://placehold.co/600x400/271019/e11d48?text=Conteudo+Exclusivo+1",
+                paymentLink: "" 
+            },
+            {
+                id: 2,
+                title: "parte de baixo 😈🔥",
+                price: "50$",
+                amount: 50.00,
+                numericPrice: "R$ 50,00",
+                description: "Ensaio completo e provocante da parte de baixo sem cortes.",
+                badge: "Hot",
+                icon: "flame",
+                image: "https://placehold.co/600x400/2a0e1d/f43f5e?text=Conteudo+Exclusivo+2",
+                paymentLink: ""
+            },
+            {
+                id: 3,
+                title: "parte de cima 😈🔥😈",
+                price: "50$",
+                amount: 50.00,
+                numericPrice: "R$ 50,00",
+                description: "Fotos exclusivas e íntimas da parte de cima em alta resolução.",
+                badge: "Exclusivo",
+                icon: "heart",
+                image: "https://placehold.co/600x400/230f29/c026d3?text=Conteudo+Exclusivo+3",
+                paymentLink: ""
+            },
+            {
+                id: 4,
+                title: "corpo todo 🔥🔥😈",
+                price: "70$",
+                amount: 70.00,
+                numericPrice: "R$ 70,00",
+                description: "Ensaio completo de corpo inteiro totalmente desbloqueado.",
+                badge: "VIP",
+                icon: "crown",
+                image: "https://placehold.co/600x400/2e1018/fb7185?text=Conteudo+Exclusivo+4",
+                paymentLink: ""
+            },
+            {
+                id: 5,
+                title: "vídeo 😈",
+                price: "120$",
+                amount: 120.00,
+                numericPrice: "R$ 120,00",
+                description: "Vídeo completo em alta definição (HD) totalmente sem censura.",
+                badge: "Premium 🔥",
+                icon: "video",
+                image: "https://placehold.co/600x400/310b19/e11d48?text=Video+Exclusivo+VIP",
+                paymentLink: ""
+            }
+        ];
+
+        // Renderiza os cards com animações e ícones Lucide
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            grid.innerHTML = '';
+
+            products.forEach((product, index) => {
+                const card = document.createElement('div');
+                card.style.animationDelay = `${index * 100}ms`;
+                card.className = "opacity-0 animate-fade-up bg-cardBg/90 backdrop-blur-sm border border-zinc-800/80 rounded-2xl overflow-hidden flex flex-col justify-between shadow-xl shadow-black/60 hover:border-rose-500/60 hover:-translate-y-1 hover:shadow-rose-950/30 transition-all duration-300 group";
+
+                card.innerHTML = `
+                    <div>
+                        <!-- Container da Imagem Borrada (Embed Visual Compacto) -->
+                        <div class="relative h-36 sm:h-40 w-full overflow-hidden bg-zinc-950">
+                            <img src="${product.image}" 
+                                 onerror="this.src='https://placehold.co/600x400/18181b/e11d48?text=Aline+Fox'"
+                                 alt="${product.title}" 
+                                 class="w-full h-full object-cover blur-xl scale-125 brightness-75 group-hover:scale-110 group-hover:blur-lg transition-all duration-700 select-none pointer-events-none">
+                            
+                            <!-- Overlay de Bloqueio -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-cardBg via-black/40 to-transparent flex flex-col items-center justify-center p-2 text-center">
+                                <div class="w-9 h-9 rounded-xl bg-zinc-950/85 border border-rose-500/40 flex items-center justify-center text-rose-500 mb-1.5 shadow-md shadow-rose-950/40 backdrop-blur-md group-hover:scale-110 group-hover:border-rose-400 transition-transform duration-300">
+                                    <i data-lucide="lock" class="w-4 h-4"></i>
+                                </div>
+                                <span class="text-[9px] font-bold uppercase tracking-wider text-zinc-200 bg-black/70 px-2 py-0.5 rounded-full backdrop-blur-md border border-white/10 flex items-center gap-1">
+                                    <i data-lucide="eye-off" class="w-2.5 h-2.5 text-rose-400"></i>
+                                    Bloqueado
+                                </span>
+                            </div>
+
+                            <!-- Badge Superior -->
+                            <span class="absolute top-2 left-2 bg-gradient-to-r from-rose-600 to-pink-600 text-white text-[9px] font-bold px-2 py-0.5 rounded-full shadow flex items-center gap-1">
+                                <i data-lucide="${product.icon}" class="w-2.5 h-2.5"></i>
+                                ${product.badge}
+                            </span>
+
+                            <!-- Preço Destacado -->
+                            <span class="absolute top-2 right-2 bg-zinc-950/90 backdrop-blur-md border border-emerald-500/30 text-emerald-400 text-xs font-black px-2 py-0.5 rounded-full shadow">
+                                ${product.price}
+                            </span>
+                        </div>
+
+                        <!-- Informações do Pacote -->
+                        <div class="p-3 sm:p-3.5 pb-2">
+                            <h3 class="text-sm sm:text-base font-black text-white mb-1 group-hover:text-rose-400 transition-colors leading-snug">${product.title}</h3>
+                            <p class="text-[11px] sm:text-xs text-zinc-400 leading-relaxed line-clamp-2">${product.description}</p>
+                        </div>
+                    </div>
+
+                    <!-- Botão de Compra PIX com Efeito Shimmer -->
+                    <div class="p-3 sm:p-3.5 pt-1">
+                        <button onclick="openPixCheckout(${product.id})" 
+                                class="relative overflow-hidden w-full py-2.5 px-2.5 rounded-xl bg-gradient-to-r from-rose-600 via-pink-600 to-purple-600 hover:from-rose-500 hover:via-pink-500 hover:to-purple-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-md shadow-rose-600/20 active:scale-[0.97] transition-all cursor-pointer group/btn">
+                            <span class="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover/btn:animate-shimmer"></span>
+                            <i data-lucide="qr-code" class="w-3.5 h-3.5 shrink-0"></i>
+                            <span class="truncate">PIX ${product.price}</span>
+                        </button>
+                    </div>
+                `;
+
+                grid.appendChild(card);
+            });
+
+            // Inicializa os ícones da biblioteca Lucide
+            lucide.createIcons();
+        }
+
+        // Abre o modal de pagamento PIX com animação suave
+        function openPixCheckout(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            document.getElementById('modal-item-name').textContent = product.title;
+            document.getElementById('modal-item-price').textContent = `${product.price} (${product.numericPrice})`;
+            document.getElementById('copy-feedback').classList.add('hidden');
+            document.getElementById('form-error-msg').classList.add('hidden');
+
+            // Inicia sempre na etapa de coleta de E-mail e Telefone
+            document.getElementById('customer-info-form').classList.remove('hidden');
+            document.getElementById('pix-payment-step').classList.add('hidden');
+
+            const linkContainer = document.getElementById('payment-link-container');
+            const pendingContainer = document.getElementById('payment-pending-container');
+            const externalLink = document.getElementById('external-pix-link');
+            const directLinkInput = document.getElementById('pix-link-copy-input');
+            const qrContainer = document.getElementById('qrcode-canvas');
+
+            // Gera o código PIX Copia e Cola (EMV BR Code) já com a chave e o valor exato do pacote
+            const pixPayload = generatePixPayload(PIX_KEY, product.amount, `AFPACK${product.id}`);
+
+            if (pixPayload) {
+                if (product.paymentLink && product.paymentLink.trim() !== "") {
+                    externalLink.href = product.paymentLink;
+                    externalLink.classList.remove('hidden');
+                } else {
+                    externalLink.classList.add('hidden');
+                }
+
+                directLinkInput.value = pixPayload;
+                
+                // Limpa e gera o novo QR Code com valor pré-programado
+                qrContainer.innerHTML = '';
+                new QRCode(qrContainer, {
+                    text: pixPayload,
+                    width: 175,
+                    height: 175,
+                    colorDark: "#09090b",
+                    colorLight: "#ffffff",
+                    correctLevel: QRCode.CorrectLevel.M
+                });
+
+                linkContainer.classList.remove('hidden');
+                pendingContainer.classList.add('hidden');
+            }
+
+            const modal = document.getElementById('pix-modal');
+            const modalContent = document.getElementById('pix-modal-content');
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Trigger reflow para animação
+            requestAnimationFrame(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            });
+
+            lucide.createIcons();
+        }
+
+        // Máscara automática para número de telefone brasileiro
+        function formatPhone(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value.length > 11) value = value.slice(0, 11);
+
+            if (value.length > 6) {
+                input.value = `(${value.slice(0, 2)}) ${value.slice(2, 7)}-${value.slice(7)}`;
+            } else if (value.length > 2) {
+                input.value = `(${value.slice(0, 2)}) ${value.slice(2)}`;
+            } else if (value.length > 0) {
+                input.value = `(${value}`;
+            }
+        }
+
+        // Valida E-mail e Telefone e libera o QR Code PIX
+        function submitCustomerInfo(event) {
+            event.preventDefault();
+            const email = document.getElementById('customer-email').value.trim();
+            const phone = document.getElementById('customer-phone').value.trim();
+            const digitsOnly = phone.replace(/\D/g, '');
+            const errorMsg = document.getElementById('form-error-msg');
+
+            if (!email || !email.includes('@') || digitsOnly.length < 10) {
+                errorMsg.classList.remove('hidden');
+                return;
+            }
+
+            errorMsg.classList.add('hidden');
+            document.getElementById('confirmed-email').textContent = email;
+            document.getElementById('confirmed-phone').textContent = phone;
+
+            document.getElementById('customer-info-form').classList.add('hidden');
+            document.getElementById('pix-payment-step').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        // Permite voltar para editar o E-mail ou Telefone
+        function editCustomerInfo() {
+            document.getElementById('pix-payment-step').classList.add('hidden');
+            document.getElementById('customer-info-form').classList.remove('hidden');
+            document.getElementById('copy-feedback').classList.add('hidden');
+        }
+
+        // Fecha o modal com animação suave
+        function closeModal() {
+            const modal = document.getElementById('pix-modal');
+            const modalContent = document.getElementById('pix-modal-content');
+            
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 300);
+        }
+
+        // Copia o texto/chave PIX
+        function copyPixCode() {
+            const copyInput = document.getElementById('pix-copy-input');
+            copyInput.select();
+            copyInput.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+                const feedback = document.getElementById('copy-feedback');
+                feedback.classList.remove('hidden');
+                setTimeout(() => {
+                    feedback.classList.add('hidden');
+                }, 3000);
+            } catch (err) {
+                console.error('Erro ao copiar:', err);
+            }
+        }
+
+        // Copia o link direto de pagamento
+        function copyDirectLink() {
+            const copyInput = document.getElementById('pix-link-copy-input');
+            copyInput.select();
+            copyInput.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+                const feedback = document.getElementById('copy-feedback');
+                feedback.classList.remove('hidden');
+                setTimeout(() => {
+                    feedback.classList.add('hidden');
+                }, 3000);
+            } catch (err) {
+                console.error('Erro ao copiar:', err);
+            }
+        }
+
+        // Fechar modal ao clicar fora da caixa
+        document.getElementById('pix-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Inicializa a página
+        window.addEventListener('DOMContentLoaded', renderProducts);
+    </script>
+</body>
+</html>
